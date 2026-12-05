@@ -1,0 +1,13 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "windows-msvc", "displayName": "Windows x64 / MSVC 2022",
+      "generator": "Visual Studio 17 2022", "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/ascii",
+      "cacheVariables": {"CMAKE_PREFIX_PATH": "$env{FLUXBAR_QT_DIR}", "BUILD_TESTING": "ON"}
+    }
+  ],
+  "buildPresets": [{"name": "release", "configurePreset": "windows-msvc", "configuration": "Release"}],
+  "testPresets": [{"name": "release", "configurePreset": "windows-msvc", "configuration": "Release", "output": {"outputOnFailure": true}}]
+}

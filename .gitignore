@@ -1,0 +1,7 @@
+/build/
+/dist/
+/.tools/
+/.cache/
+*.user
+*.log
+CMakeUserPresets.json
